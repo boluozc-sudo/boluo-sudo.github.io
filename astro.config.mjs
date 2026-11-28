@@ -58,7 +58,7 @@ export default defineConfig({
 				{
 					name: "JetBrains Mono",
 					cssVariable: "--font-jetbrains-mono",
-					provider: fontProviders.fontsource(),
+					provider: fontProviders.local(),
 					styles: ["normal", "italic"],
 				},
 				{

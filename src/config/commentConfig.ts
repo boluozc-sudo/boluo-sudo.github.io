@@ -12,7 +12,7 @@ export const commentConfig: CommentConfig = {
 	giscus: {
 		repo: "your-github-username/your-repo-name",
 		repoId: "your-repo-id",
-		category: "Announcements",
+		category: "公告",
 		categoryId: "your-category-id",
 		mapping: "pathname",
 		strict: "0",
