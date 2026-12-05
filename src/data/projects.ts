@@ -19,7 +19,24 @@ export interface Project {
 	showImage?: boolean;
 }
 
-export const projectsData: Project[] = [];
+export const projectsData: Project[] = [
+	{
+		id: "Bolthyr",
+		title: "Bolthyr-Napcat",
+		description: "基于Napcat开发的框架项目",
+		image: "",
+		category: "desktop",
+		techStack: ["QQ", "Napcat", "Rebot", "EPL"],
+		status: "in-progress",
+		liveDemo: "",
+		sourceCode: "",
+		visitUrl: "",
+		startDate: "2025-10-05",
+		endDate: "",
+		featured: true,
+		tags: ["QQ", "Napcat", "Rebot"],
+	},
+];
 
 // Get project statistics
 export const getProjectStats = () => {

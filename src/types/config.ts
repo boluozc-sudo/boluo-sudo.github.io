@@ -432,8 +432,8 @@ export interface SidebarLayoutConfig {
 }
 
 export interface SakuraConfig {
-	enable: boolean;
-	switchable?: boolean;
+	enable: false;
+	switchable: boolean;
 	sakuraNum: number;
 	limitTimes: number;
 	size: {

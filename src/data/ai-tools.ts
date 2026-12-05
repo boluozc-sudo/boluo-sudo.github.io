@@ -36,4 +36,23 @@ export interface AITool {
 }
 
 // Replace the examples below with your own AI tools
-export const aiToolsData: AITool[] = [];
+export const aiToolsData: AITool[] = [
+	{
+  id: "deepseek",
+  name: "DeepSeek",
+  description: {
+    zh_CN: "回复速度快，方便使用",
+    en: "Powerful AI model for coding."
+  },
+  icon: "simple-icons:deepseek",
+  category: "chat",
+  frequency: "daily",
+  url: "https://chat.deepseek.com/",
+  usage: {
+    zh_CN: "查资料"
+  },
+  tags: ["LLM", "Coding"],
+  color: "#4D6BFE"
+	},
+
+]

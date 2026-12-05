@@ -21,6 +21,6 @@ export const pioConfig: PioConfig = {
 		home: "点击这里返回首页！", // 首页提示
 		skin: ["想看看我的新衣服吗？", "这套新衣服真好看～"], // 换装提示
 		close: "下次再见～", // 关闭提示
-		link: "https://github.com/LyraVoid/Mizuki", // 关于链接
+		link: "https://github.com/boluozc-sudo", // 关于链接
 	},
 };
