@@ -13,7 +13,7 @@ export const LOCAL_PLAYLIST: Song[] = [
 		title: "Daylight",
 		artist: "Seredris",
 		cover: daylightCover,
-		url: "assets/music/url/daylight.flac",
+		url: "assets/music/url/daylight.mp3",
 		duration: 241,
 	}
 ];
